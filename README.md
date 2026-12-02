@@ -8,7 +8,8 @@ we built for that work and give away.
 ## Shotkit
 
 **Ship on-brand video at scale.** Plan every shot on a board, check every frame, render every
-size. New in 3.7: Shotkit Canvas, where every clip plays and shots move.
+size. New in 3.10: sketch first, every shot of a long piece drawn in pencil before any frame
+is made. Made with it: [The Tools Change](https://whystrohm.com/films/the-tools-change), a one-minute film.
 
 [![Shotkit demo: a brief typed in Claude Code, every shot planned and every frame checked, the rough cut, then a board where the clips play and a shot is moved, and one cut in every size](https://raw.githubusercontent.com/whystrohm/shotkit/main/docs/images/demo.webp)](https://github.com/whystrohm/shotkit)
 
@@ -22,7 +23,7 @@ In Claude Code:
 /plugin install shotkit --marketplace whystrohm/shotkit
 ```
 
-[Repo](https://github.com/whystrohm/shotkit) · [Watch a real run](https://whystrohm.com/blog/shotkit-canvas-one-real-run) · [Open its board](https://whystrohm.com/shotkit/examples/whystrohm-how-we-work/board.html)
+[Repo](https://github.com/whystrohm/shotkit) · [Watch The Tools Change](https://whystrohm.com/films/the-tools-change) · [The run in Shotkit](https://whystrohm.com/films/the-tools-change#made) · [Open a live board](https://whystrohm.com/shotkit/examples/whystrohm-how-we-work/board.html)
 
 ---
 
